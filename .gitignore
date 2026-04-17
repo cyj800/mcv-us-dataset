@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training outputs
+runs/
+outputs/
+results/
+weights/
+checkpoints/
+
+# Logs and caches
+*.log
+.cache/
